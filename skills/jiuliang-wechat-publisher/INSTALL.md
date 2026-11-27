@@ -7,13 +7,13 @@
 - 公众号发布排版 [jiuliang-wechat-publisher](https://github.com/FloydTang/bjjl-content-pipeline/tree/main/skills/jiuliang-wechat-publisher)
 - 公众号配图 [jiuliang-scenes](https://github.com/FloydTang/jiuliang-scenes)
 
-可以使用 Codex 自带的 GitHub Skill 安装脚本。已安装同名 Skill 时，先保留自己的修改或备份旧版本，再安装。
+公众号排版用 Codex 自带的 GitHub Skill 安装脚本。九两场景图用完整 Git 克隆，一次取齐规则、参考图和角色素材。已安装同名 Skill 时，先保留自己的修改或备份旧版本。
 
 ```bash
 python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
   --repo FloydTang/bjjl-content-pipeline --path skills/jiuliang-wechat-publisher
-python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
-  --repo FloydTang/jiuliang-scenes --path . --name jiuliang-scenes
+mkdir -p ~/.codex/skills
+git clone --depth 1 https://github.com/FloydTang/jiuliang-scenes.git ~/.codex/skills/jiuliang-scenes
 ```
 
 新开对话，说「用 `jiuliang-wechat-publisher` 给这篇公众号文章排版」或「用 `jiuliang-scenes` 规划配图」。
@@ -25,7 +25,6 @@ python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-githu
 - 同步到公众号草稿箱还需要另行配置公众号 AppID、AppSecret 和固定出口 SSH 凭证。凭证从自己的安全位置配置，安装包不携带。将固定出口 IP 加入目标公众号的 IP 白名单。
 - 草稿同步在 macOS 上使用 `bash`、`ssh`、`curl`、`proxychains4` 和 Python 3.10+。凭证文件默认是 `~/.openclaw/workspace/.env.wechat`。可通过 `--env` 指定其他位置，通过 `WECHAT_FIXED_VPS_SSH_KEY` 指定新设备自己的已授权密钥。
 - 先用 `--preflight-only` 核验连通和公众号权限。验证后再同步草稿，详情见 `references/publish-workflow.md`。
-
 
 同步前设置本机的固定出口参数：
 
