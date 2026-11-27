@@ -1,0 +1,4 @@
+interface:
+  display_name: "九两公众号发布链路"
+  short_description: "从公众号文稿、配图、排版到草稿箱同步的半斤九两发布流程。"
+  default_prompt: "请用 jiuliang-wechat-publisher 帮我完成一篇公众号文章，从文稿整理、配图规划、文章包生成到微信公众号草稿箱同步。"

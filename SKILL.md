@@ -9,6 +9,10 @@ description: 半斤九两舰队公众号文章生产流水线 v3.4。完整流�
 
 ---
 
+## 公众号排版和配图
+
+公众号成稿的排版、图位与草稿箱同步使用 [jiuliang-wechat-publisher](skills/jiuliang-wechat-publisher/SKILL.md)。配图规划或出图时使用 [jiuliang-scenes](https://github.com/FloydTang/jiuliang-scenes)。执行前从相应仓库读取当前规则和参考文件；[安装方式](skills/jiuliang-wechat-publisher/INSTALL.md)。
+
 ## ⚠️ 账号发送规范（强制执行）
 
 所有子代理在发送 Discord 消息时，必须指定自己的 accountId：

@@ -18,6 +18,13 @@
 - 标准化内容生产流程：6 阶段闭环，角色分工明确
 - 降低人工重复劳动：自动同步 GitHub、自动发布
 
+## 从 GitHub 安装公众号 Skill
+
+- [公众号排版与草稿同步 · jiuliang-wechat-publisher](skills/jiuliang-wechat-publisher/SKILL.md)
+- [九两场景配图 · jiuliang-scenes](https://github.com/FloydTang/jiuliang-scenes)
+
+把仓库地址交给支持 GitHub Skill 安装的 Agent，即可获取规则、样例和脚本。[两个 Skill 的安装方式](skills/jiuliang-wechat-publisher/INSTALL.md)
+
 ## 🚀 快速开始
 
 ### 1. 克隆项目
